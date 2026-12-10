@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0
 
 - `no-native-html-elements`: reports `<input type="file">` and `<Input type="file">`, pointing to a `FileInput` component.
 
