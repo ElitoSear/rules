@@ -35,6 +35,7 @@ const DEFAULT_COMPONENTS: Record<string, readonly [string, string]> = {
 const INPUT_TYPE_COMPONENTS: Record<string, readonly [string, string]> = {
   checkbox: ["Checkbox", "checkbox"],
   radio: ["RadioGroupItem", "radio-group"],
+  file: ["FileInput", "file-input"],
 };
 
 function toReplacements(options: {

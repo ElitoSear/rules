@@ -80,6 +80,15 @@ ruleTester.run("no-native-html-elements", rule, {
     { code: "<Input type={'checkbox'} />;", errors: [{ messageId: "useInputTypeComponent" }] },
     { code: "<input type='radio' />;", errors: [{ messageId: "useInputTypeComponent" }] },
     {
+      code: "<Input type=\"file\" />;",
+      errors: [
+        {
+          messageId: "useInputTypeComponent",
+          data: { tag: "Input", inputType: "file", component: "FileInput", importPath: "@/components/ui/file-input" },
+        },
+      ],
+    },
+    {
       code: "<a />;",
       options: [{ components: link }],
       errors: [component({ tag: "a", name: "Link", importPath: "@repo/ui/link" })],

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `no-native-html-elements`: reports `<input type="file">` and `<Input type="file">`, pointing to a `FileInput` component.
+
 ## 0.2.0
 
 - `no-excessive-nested-ternary`: `maxDepth` option.

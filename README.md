@@ -143,7 +143,7 @@ Reports a file named `index.*` (case-insensitive, including `index.d.ts` and `in
 
 ### no-native-html-elements
 
-Reports native elements that have a design-system equivalent (`button`, `input`, `select`, `table` family, `textarea`, `hr`, and so on), `<input type="checkbox">` and `type="radio"`, and a `div` wrapping a `Label` and a form control.
+Reports native elements that have a design-system equivalent (`button`, `input`, `select`, `table` family, `textarea`, `hr`, and so on), `<input type="checkbox">`, `type="radio"` and `type="file"` (use a `FileInput` picker), and a `div` wrapping a `Label` and a form control.
 
 | Option | Default | Meaning |
 | --- | --- | --- |
